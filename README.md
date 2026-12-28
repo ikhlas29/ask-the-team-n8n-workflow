@@ -1,6 +1,6 @@
 # AskTheTeam Chat Agent
 
-Lightweight n8n workflow that answers team-related questions using GPT and a backend service.
+Lightweight n8n workflow that answers the team-related questions using GPT and a backend service.
 
 ## For Quick Start
 
